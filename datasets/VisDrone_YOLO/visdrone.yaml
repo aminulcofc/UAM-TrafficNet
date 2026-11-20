@@ -1,0 +1,17 @@
+path: D:/PhD_Urban_Traffic_Monitoring/datasets/VisDrone_YOLO
+
+train: images/train
+val: images/val
+test: images/test
+
+nc: 8
+
+names:
+  0: bicycle
+  1: car
+  2: van
+  3: truck
+  4: tricycle
+  5: awning-tricycle
+  6: bus
+  7: motor

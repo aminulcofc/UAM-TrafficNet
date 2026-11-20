@@ -1,0 +1,55 @@
+﻿# Python temporary files
+__pycache__/
+*.py[cod]
+*.cache
+
+# Exclude redundant dataset backup
+datasets/VisDrone_YOLO_backup/
+
+# Regenerable dataset cache
+datasets/VisDrone_YOLO/**/*.cache
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Training checkpoints
+experiments/**/weights/
+
+# Temporary training visualizations
+experiments/**/train_batch*.jpg
+experiments/**/val_batch*.jpg
+
+# Python environments
+.venv/
+venv/
+env/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Sensitive files
+.env
+.env.*
+
+# Temporary files
+*.log
+*.tmp
+
+# Research papers
+papers/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Exclude manuscript files
+/paper.docx
+~$*.docx
+
+# Exclude manuscript files
+/paper.docx
+~$*.docx

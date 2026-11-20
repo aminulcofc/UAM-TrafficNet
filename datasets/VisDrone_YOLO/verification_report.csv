@@ -1,0 +1,4 @@
+split,images,labels,objects,empty_labels,missing_labels,orphan_labels,invalid_images,invalid_rows,invalid_classes,invalid_coordinates,nonfinite_values,status
+train,6471,6471,236808,148,0,0,0,0,0,0,0,PASS
+val,548,548,24790,2,0,0,0,0,0,0,0,PASS
+test,1610,1610,47720,22,0,0,0,0,0,0,0,PASS

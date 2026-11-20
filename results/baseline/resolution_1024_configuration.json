@@ -1,0 +1,13 @@
+{
+    "experiment": "YOLO11s 1024 Resolution Feasibility",
+    "model": "yolo11s.pt",
+    "resolution": 1024,
+    "epochs": 1,
+    "batch_size": 1,
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "amp": false,
+    "gpu": "NVIDIA GeForce GTX 1650",
+    "seed": 42,
+    "start_time": "2026-11-20T22:48:28.512678"
+}

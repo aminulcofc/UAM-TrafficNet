@@ -1,0 +1,14 @@
+{
+    "experiment": "YOLO11s Baseline Smoke Test",
+    "status": "COMPLETED",
+    "image_size": 640,
+    "epochs": 1,
+    "batch_size": 1,
+    "gpu": "NVIDIA GeForce GTX 1650",
+    "training_time_minutes": 12.744,
+    "peak_gpu_allocated_GB": 0.863,
+    "peak_gpu_reserved_GB": 1.104,
+    "output_directory": "D:\\PhD_Urban_Traffic_Monitoring\\experiments\\baseline\\YOLO11s_smoke_test",
+    "best_weights": "D:\\PhD_Urban_Traffic_Monitoring\\experiments\\baseline\\YOLO11s_smoke_test\\weights\\best.pt",
+    "last_weights": "D:\\PhD_Urban_Traffic_Monitoring\\experiments\\baseline\\YOLO11s_smoke_test\\weights\\last.pt"
+}

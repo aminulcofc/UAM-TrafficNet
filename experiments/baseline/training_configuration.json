@@ -1,0 +1,19 @@
+{
+    "experiment": "YOLO11s Baseline",
+    "model": "yolo11s.pt",
+    "dataset": "D:\\PhD_Urban_Traffic_Monitoring\\datasets\\VisDrone_YOLO\\visdrone.yaml",
+    "image_size": 640,
+    "epochs": 1,
+    "batch_size": 1,
+    "device": 0,
+    "workers": 0,
+    "seed": 42,
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0005,
+    "amp": true,
+    "gpu": "NVIDIA GeForce GTX 1650",
+    "pytorch": "2.2.2+cu121",
+    "ultralytics": "8.4.216",
+    "start_time": "2026-11-20T22:27:24.349304"
+}
