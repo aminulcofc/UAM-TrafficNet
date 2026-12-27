@@ -1,0 +1,23 @@
+{
+    "experiment": "YOLO11s full baseline at 1024 resolution",
+    "model": "yolo11s.pt",
+    "dataset_yaml": "D:\\PhD_Urban_Traffic_Monitoring\\datasets\\VisDrone_YOLO\\visdrone.yaml",
+    "target_epochs": 200,
+    "image_size": 1024,
+    "batch_size": 1,
+    "device": 0,
+    "workers": 0,
+    "seed": 42,
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0005,
+    "amp": false,
+    "patience": 30,
+    "save_period": 10,
+    "resume": false,
+    "gpu": "NVIDIA GeForce GTX 1650",
+    "vram_gb": 4.0,
+    "pytorch": "2.2.2+cu121",
+    "ultralytics": "8.4.216",
+    "start_time": "2026-11-21T03:19:48.142538"
+}

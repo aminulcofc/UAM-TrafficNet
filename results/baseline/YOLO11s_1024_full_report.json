@@ -1,0 +1,19 @@
+{
+    "experiment": "YOLO11s full baseline at 1024 resolution",
+    "status": "COMPLETED",
+    "error": null,
+    "target_epochs": 200,
+    "image_size": 1024,
+    "batch_size": 1,
+    "amp": false,
+    "gpu": "NVIDIA GeForce GTX 1650",
+    "vram_gb": 4.0,
+    "elapsed_minutes_this_session": 4477.773,
+    "peak_gpu_allocated_gb": 1.576,
+    "peak_gpu_reserved_gb": 1.824,
+    "run_directory": "D:\\PhD_Urban_Traffic_Monitoring\\experiments\\baseline\\YOLO11s_1024_full",
+    "best_weights": "D:\\PhD_Urban_Traffic_Monitoring\\experiments\\baseline\\YOLO11s_1024_full\\weights\\best.pt",
+    "last_weights": "D:\\PhD_Urban_Traffic_Monitoring\\experiments\\baseline\\YOLO11s_1024_full\\weights\\last.pt",
+    "results_csv": "D:\\PhD_Urban_Traffic_Monitoring\\experiments\\baseline\\YOLO11s_1024_full\\results.csv",
+    "timestamp": "2026-11-24T05:57:34.631710"
+}
