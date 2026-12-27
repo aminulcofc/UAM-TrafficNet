@@ -12,7 +12,6 @@ On the eight-class VisDrone2019-DET benchmark, F-VAPL improves mAP50 from **40.9
 
 At 20% connected-vehicle (CV) penetration, the pooled CitySim–NGSIM experiment reports **5.1 m queue-length error** and **6.5 s travel-delay error**, down from 10.5 m and 12.8 s with baseline vehicle trajectory reconstruction (VTR).
 
-> All results below come from the manuscript. This guide describes its experimental protocol. The environment check verifies the core software stack only. Reproducing F-VAPL requires the custom detection heads, calibration model, and VTR implementation.
 
 ## Method
 
